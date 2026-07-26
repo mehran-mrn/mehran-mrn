@@ -100,20 +100,13 @@ I value:
 
 ---
 
-## GitHub Stats
+## Current Focus
 
-<div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=mehran-mrn&show_icons=true&hide_border=true&theme=transparent"
-    alt="GitHub stats"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehran-mrn&layout=compact&hide_border=true&theme=transparent&langs_count=8"
-    alt="Most used languages"
-    height="165"
-  />
-</div>
+- Building reliable backend applications with Laravel
+- Designing modular and maintainable software systems
+- Developing custom WordPress and WooCommerce solutions
+- Using Python for automation, data processing, and education
+- Expanding my production experience with Go and C#
 
 ---
 
