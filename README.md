@@ -1,138 +1,69 @@
-<h1 align="center">Hi, I'm Mehran Marandi 👋</h1>
+# MRN Price Engine
+# نبض قیمت
 
 <p align="center">
-  <strong>Software Engineer · Backend Developer · Laravel & WordPress Specialist</strong>
-</p>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=2E8B57&center=true&vCenter=true&width=760&lines=Senior+Laravel+%26+PHP+Developer;Backend+Systems+%26+Software+Architecture;WordPress+%26+WooCommerce+Development;Python+Developer+%26+University+Instructor;Building+Reliable+and+Maintainable+Software"
-    alt="Typing SVG"
-  />
-</p>
-
----
-
-## About Me
-
-I am a software engineer and backend developer with more than a decade of experience designing, building, and maintaining software systems.
-
-My primary expertise is in **PHP and Laravel**, where I focus on backend development, modular architecture, APIs, business applications, automation, and maintainable software design.
-
-I also have professional experience developing custom solutions for **WordPress and WooCommerce**, including plugins, themes, integrations, and performance-focused websites.
-
-Beyond PHP, I have worked with **Python, C#, and Go** across different projects. I also have university-level teaching experience in programming and Python.
-
-I enjoy solving real-world problems and turning complex requirements into simple, reliable, and scalable software.
-
-### Areas of Expertise
-
-* Backend development with **Laravel and PHP**
-* Software architecture and modular system design
-* Custom **WordPress plugin and theme development**
-* **WooCommerce** customization and integration
-* REST API design and third-party integrations
-* Automation and data processing with **Python**
-* Application development with **C# and Go**
-* Relational database design and optimization
-* Linux server administration and deployment
-* Docker-based development and production environments
-* Legacy system modernization and codebase refactoring
-
-> I focus on building software that is not only functional, but also reliable, maintainable, and easy to extend.
-
----
-
-## Tech Stack
-
-### Backend
-
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C Sharp" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-</p>
-
-### WordPress Ecosystem
-
-<p>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
-</p>
-
-### Databases & Infrastructure
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-### Frontend & Integration
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API" />
-</p>
-
----
-
-## Engineering Principles
-
-I value:
-
-* Simple architecture over unnecessary complexity
-* Readable and maintainable code
-* Clear separation of responsibilities
-* Reliable and predictable systems
-* Practical security and performance
-* Thoughtful use of abstractions
-* Documentation of important technical decisions
-* Software designed for long-term change
-
----
-
-## Current Focus
-
-- Building reliable backend applications with Laravel
-- Designing modular and maintainable software systems
-- Developing custom WordPress and WooCommerce solutions
-- Using Python for automation, data processing, and education
-- Expanding my production experience with Go and C#
-
----
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mehran-marandi-644aa616b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mehranmarandi90@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://t.me/Mehran_MRN" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=mehran-mrn&label=Profile%20Views&color=2E8B57&style=flat"
-    alt="Profile Views"
-  />
+  <img src="assets/images/logo.svg" alt="MRN Price Engine Logo" width="128" height="128">
 </p>
 
 <p align="center">
-  <em>Simple architecture. Reliable code. Practical solutions.</em>
+  <strong>افزونه مستقل وردپرس قیمت‌گذاری پویا بر پایه طلا، ارز، سکه و رمزارز برای WordPress/WooCommerce</strong>
 </p>
+
+<p align="center">
+  <a href="#-ویژگی‌ها">ویژگی‌ها</a> •
+  <a href="#-نیازمندی‌ها">نیازمندی‌ها</a> •
+  <a href="#-نصب">نصب</a> •
+  <a href="#-معماری">معماری</a> •
+  <a href="#-منابع-داده">منابع داده</a> •
+  <a href="#-فرمول-محصول">فرمول محصول</a> •
+  <a href="#-نمایش-در-سایت">نمایش در سایت</a> •
+  <a href="#-امنیت-و-پایداری">امنیت و پایداری</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-1.2.0-blue?style=flat-square" alt="Version">
+  <img src="https://img.shields.io/badge/WooCommerce-Compatible-96588A?style=flat-square&logo=woocommerce" alt="WooCommerce">
+  <img src="https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat-square&logo=php" alt="PHP">
+  <img src="https://img.shields.io/badge/WordPress-6.6+-21759B?style=flat-square&logo=wordpress" alt="WordPress">
+  <img src="https://img.shields.io/badge/License-GPL--2.0--or--later-blue?style=flat-square" alt="License">
+</p>
+
+---
+
+## ✨ ویژگی‌ها
+
+- **قیمت‌گذاری پویا** بر اساس نرخ‌های لحظه‌ای طلا، ارز، سکه و رمزارز
+- **۳۹+ منبع داده** معتبر داخلی و بین‌المللی
+- **تبدیل ارز هوشمند** با استفاده از الگوریتم جستجوی گراف
+- **فرمول‌نویسی پیشرفته** با قابلیت تنظیم درصد سود، هزینه ثابت و گرد کردن
+- **تاریخچه نرخ‌ها** برای تحلیل و گزارش‌گیری
+- **بلوک اختصاصی** در ویرایشگر گوتنبرگ
+- **شورت‌کدهای قدرتمند** برای نمایش در هر جای سایت
+- **ادغام کامل با ووکامرس** (قفل قیمت در سبد خرید، ذخیره مبنای قیمت در سفارشات)
+- **بدون درخواست خارجی** در زمان بازدید کاربر
+- **API REST عمومی** برای تازه‌سازی جدول‌های قیمت
+- **امنیت بالا** با استفاده از Nonce، Capability و Sanitization
+- **پشتیبانی از چندین ارز** و تبدیل خودکار به ارز فروشگاه
+
+---
+
+## 📋 نیازمندی‌ها
+
+- **WordPress** 6.6 یا بالاتر
+- **PHP** 8.1 یا بالاتر
+- **WooCommerce** (اختیاری - برای قیمت‌گذاری محصولات؛ تابلوی نرخ‌ها بدون ووکامرس نیز کار می‌کنند)
+
+---
+
+## 🚀 نصب
+
+### از طریق وردپرس
+1. به **پیشخوان → افزونه‌ها → افزودن** بروید
+2. فایل `mrn-price-engine.zip` را آپلود کنید
+3. افزونه را فعال کنید
+
+### از طریق گیت
+```bash
+git clone https://github.com/mehran-mrn/mrn-price-engine.git
+cd mrn-price-engine
+composer install
