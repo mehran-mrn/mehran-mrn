@@ -1,87 +1,145 @@
-<h1 align="center">سلام! من مهران هستم 👋</h1>
+<h1 align="center">Hi, I'm Mehran Marandi 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E8B57&width=600&lines=%D9%85%D9%87%D9%86%D8%AF%D8%B3+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D9%88%D8%B1%D8%AF%D9%BE%D8%B1%D8%B3;%D8%AA%D9%88%D8%B3%D8%B9%D9%87%E2%80%8C%D8%AF%D9%87%D9%86%D8%AF%D9%87+%D8%A7%D8%B3%D8%AA%D8%A7%DA%A9;%D9%85%D8%B9%D9%85%D8%A7%D8%B1+%D8%B3%DB%8C%D8%B3%D8%AA%D9%85%E2%80%8C%D9%87%D8%A7%DB%8C+%D8%AA%D9%88%D8%B2%DB%8C%D8%B9%E2%80%8C%D8%B4%D8%AF%D9%87;%D8%B9%D8%A7%D8%B4%D9%82+%DA%A9%D8%AF+%D8%A8%D8%A7%D8%B2;%20%D9%88+%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C" alt="Typing SVG" />
+  <strong>Software Engineer · Backend Developer · Laravel & WordPress Specialist</strong>
+</p>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=2E8B57&center=true&vCenter=true&width=760&lines=Senior+Laravel+%26+PHP+Developer;Backend+Systems+%26+Software+Architecture;WordPress+%26+WooCommerce+Development;Python+Developer+%26+University+Instructor;Building+Reliable+and+Maintainable+Software"
+    alt="Typing SVG"
+  />
 </p>
 
 ---
 
-## 👨‍💻 درباره من
+## About Me
 
-من **مهران** هستم، یک توسعه‌دهنده‌ی نرم‌افزار با **بیش از 15 سال** تجربه در زمینه‌های:
+I am a software engineer and backend developer with more than a decade of experience designing, building, and maintaining software systems.
 
-- 🧩 **توسعه‌ی پلاگین‌های وردپرس** و معماری ماژولار
-- 🛒 **یکپارچه‌سازی ووکامرس** با سیستم‌های سفارشی
-- ☁️ **مدیریت سیستم‌های توزیع‌شده** و مانیتورینگ
-- 🐍 **اسکریپت‌نویسی با Python** و اتوماسیون
-- 🐧 **مدیریت سرورهای لینوکسی** و دواپس
+My primary expertise is in **PHP and Laravel**, where I focus on backend development, modular architecture, APIs, business applications, automation, and maintainable software design.
 
-> 💡 **ایمان من:** کدِ باکیفیت و اوپن‌سورس، پایه‌ی هر پلتفرم موفق و قابل‌اعتمادی است.
+I also have professional experience developing custom solutions for **WordPress and WooCommerce**, including plugins, themes, integrations, and performance-focused websites.
+
+Beyond PHP, I have worked with **Python, C#, and Go** across different projects. I also have university-level teaching experience in programming and Python.
+
+I enjoy solving real-world problems and turning complex requirements into simple, reliable, and scalable software.
+
+### Areas of Expertise
+
+* Backend development with **Laravel and PHP**
+* Software architecture and modular system design
+* Custom **WordPress plugin and theme development**
+* **WooCommerce** customization and integration
+* REST API design and third-party integrations
+* Automation and data processing with **Python**
+* Application development with **C# and Go**
+* Relational database design and optimization
+* Linux server administration and deployment
+* Docker-based development and production environments
+* Legacy system modernization and codebase refactoring
+
+> I focus on building software that is not only functional, but also reliable, maintainable, and easy to extend.
 
 ---
 
-## 🚀 پروژه‌ی شاخص: MRN Price Engine
+## Tech Stack
 
-<p align="center">
-  <a href="https://github.com/mehran-mrn/mrn-price-engine">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mehran-mrn&repo=mrn-price-engine&theme=tokyonight&hide_border=true" alt="MRN Price Engine" />
-  </a>
+### Backend
+
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C Sharp" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
 </p>
 
-یک **موتور حرفه‌ای قیمت‌گذاری پویا** برای وردپرس و ووکامرس که نرخ‌های طلا، ارز و رمزارز را از منابع معتبر دریافت و به‌صورت محلی کش می‌کند.
+### WordPress Ecosystem
 
-**ویژگی‌های کلیدی:**
-- ⚡ **بدون درخواست خارجی** در فرانت‌اند (همه چیز محلی است)
-- 🔌 **اتصال به ۵+ منبع داده** (Navasan, CoinGecko, Frankfurter, Metals.Dev, JSON سفارشی)
-- 🛒 **قیمت‌گذاری پویا** برای محصولات ساده و متغیر
-- 📊 **ویجت و شورت‌کد** برای نمایش نرخ‌ها در سایت
-- 🎨 **رابط کاربری فارسی** و کاملاً ریسپانسیو
-- 🧩 **معماری ماژولار** با استفاده از Interface
+<p>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+</p>
 
----
+### Databases & Infrastructure
 
-## 🛠️ مهارت‌ها و تکنولوژی‌ها
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+### Frontend & Integration
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API" />
 </p>
 
 ---
 
-## 📊 آمار گیت‌هاب
+## Engineering Principles
+
+I value:
+
+* Simple architecture over unnecessary complexity
+* Readable and maintainable code
+* Clear separation of responsibilities
+* Reliable and predictable systems
+* Practical security and performance
+* Thoughtful use of abstractions
+* Documentation of important technical decisions
+* Software designed for long-term change
+
+---
+
+## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mehran-mrn&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehran-mrn&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=mehran-mrn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="Mehran's GitHub Statistics"
+  />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehran-mrn&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
 
-## 📫 راه‌های ارتباطی
+## Connect With Me
 
 <p align="center">
-  <a href="[https://linkedin.com/in/mehran-mrn](https://www.linkedin.com/in/mehran-marandi-644aa616b/)" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/mehran-marandi-644aa616b/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:mehranmarandi90@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://t.me/Mehran_MRN" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mehran-mrn&label=بازدید%20پروفایل&color=2E8B57" alt="Profile Views" />
-  <br/>
-  <i>"کیفیت، سادگی و آزادی؛ سه اصل اساسی کد من."</i>
+  <img
+    src="https://komarev.com/ghpvc/?username=mehran-mrn&label=Profile%20Views&color=2E8B57&style=flat"
+    alt="Profile Views"
+  />
+</p>
+
+<p align="center">
+  <em>Simple architecture. Reliable code. Practical solutions.</em>
 </p>
