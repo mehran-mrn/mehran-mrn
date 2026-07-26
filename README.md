@@ -100,20 +100,20 @@ I value:
 
 ---
 
-## GitHub Statistics
+## GitHub Stats
 
-<p align="center">
+<div align="center">
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=mehran-mrn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    alt="Mehran's GitHub Statistics"
+    src="https://github-readme-stats.vercel.app/api?username=mehran-mrn&show_icons=true&hide_border=true&theme=transparent"
+    alt="GitHub stats"
+    height="165"
   />
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehran-mrn&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Most Used Languages"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehran-mrn&layout=compact&hide_border=true&theme=transparent&langs_count=8"
+    alt="Most used languages"
+    height="165"
   />
-</p>
+</div>
 
 ---
 
