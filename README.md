@@ -67,16 +67,13 @@
 ## 📫 راه‌های ارتباطی
 
 <p align="center">
-  <a href="https://linkedin.com/in/mehran-mrn" target="_blank">
+  <a href="[https://linkedin.com/in/mehran-mrn](https://www.linkedin.com/in/mehran-marandi-644aa616b/)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:mehran@example.com">
+  <a href="mailto:mehranmarandi90@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://mrn.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=about.me&logoColor=white" />
-  </a>
-  <a href="https://t.me/mehran_mrn" target="_blank">
+  <a href="https://t.me/Mehran_MRN" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
 </p>
